@@ -71,6 +71,7 @@ sk472@beef0000 {
 sk474@dead0000 {
         compatible = "skel,sk474";
         reg = <0xdead0000 0x100>;
+        skel,sync-mode;
 };
 
     ```
