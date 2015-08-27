@@ -25,7 +25,7 @@ The Skeleton Device binding represents the SK11 device produced by the Skeleton 
 
 
 ## Example
-*
+* Example 1
     ```
 sk11@0 {
         compatible = "skel,sk11";
